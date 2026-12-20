@@ -1,0 +1,20 @@
+{
+  "name": "datapi",
+  "package": "datapi",
+  "version": "1.0.0",
+  "title": "مكتبة datapi للغة APL",
+  "description": "مكتبة datapi للغة APL. كلمات عربية للغة APL تلف حزمة datapi.",
+  "entry": "datapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datapi"
+}
